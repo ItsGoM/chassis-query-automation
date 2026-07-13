@@ -1,16 +1,3 @@
-
-"""
-Refactored automation script.
-
-Improvements:
-- main() entry point
-- Type hints
-- Docstrings
-- Logging
-- Constants
-- try/finally cleanup
-"""
-
 import logging
 import re
 import time
